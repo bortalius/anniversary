@@ -1,0 +1,1115 @@
+{
+ "meta": {
+  "title": "a galaxy of love",
+  "start_date": "2025-12-06T00:00:00",
+  "next_meeting": "",
+  "distance_km": 1240,
+  "city_me": "мой город",
+  "city_you": "твой город",
+  "music": "",
+  "show_placeholder_note": false,
+  "placeholder_note": "текст-пример · замените в content.json"
+ },
+ "intro": {
+  "title": "A Galaxy of Love for You",
+  "subtitle": "happy anniversary, my life",
+  "button": "enter our universe",
+  "gif": "static/stickers/intro.gif",
+  "burst_text": "1st Anniversary!",
+  "skip": "пропустить »",
+  "hint": "тяни — облететь  ·  колесо / щипок — ближе  ·  жми на светящиеся слова"
+ },
+ "love_translations": [
+  "я тебя люблю",
+  "i love you",
+  "я тебе кохаю",
+  "я цябе кахаю",
+  "kocham cię",
+  "miluji tě",
+  "ľúbim ťa",
+  "обичам те",
+  "волим те",
+  "volim te",
+  "ljubim te",
+  "те сакам",
+  "je t'aime",
+  "te quiero",
+  "te amo",
+  "eu te amo",
+  "amo-te",
+  "ti amo",
+  "ich liebe dich",
+  "ik hou van jou",
+  "jag älskar dig",
+  "jeg elsker deg",
+  "jeg elsker dig",
+  "ég elska þig",
+  "rakastan sinua",
+  "ma armastan sind",
+  "es tevi mīlu",
+  "aš tave myliu",
+  "szeretlek",
+  "te iubesc",
+  "σ' αγαπώ",
+  "të dua",
+  "seni seviyorum",
+  "mən səni sevirəm",
+  "мен сені жақсы көремін",
+  "men seni sevaman",
+  "мен сени сүйөм",
+  "мин сине яратам",
+  "мин һине яратам",
+  "ман туро дӯст медорам",
+  "men seni söýýärin",
+  "би чамд хайртай",
+  "მიყვარხარ",
+  "ես քեզ սիրում եմ",
+  "أحبك",
+  "אני אוהב אותך",
+  "אני אוהבת אותך",
+  "دوستت دارم",
+  "مجھے تم سے محبت ہے",
+  "मुझे तुमसे प्यार है",
+  "আমি তোমাকে ভালোবাসি",
+  "நான் உன்னை காதலிக்கிறேன்",
+  "నేను నిన్ను ప్రేమిస్తున్నాను",
+  "माझं तुझ्यावर प्रेम आहे",
+  "હું તને પ્રેમ કરું છું",
+  "ਮੈਨੂੰ ਤੇਰੇ ਨਾਲ ਪਿਆਰ ਹੈ",
+  "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ",
+  "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു",
+  "म तिमीलाई माया गर्छु",
+  "මම ඔයාට ආදරෙයි",
+  "我爱你",
+  "我愛你",
+  "愛してる",
+  "大好き",
+  "사랑해",
+  "anh yêu em",
+  "em yêu anh",
+  "ฉันรักคุณ",
+  "ຂ້ອຍຮັກເຈົ້າ",
+  "ខ្ញុំស្រលាញ់អ្នក",
+  "aku cinta kamu",
+  "saya cintakan awak",
+  "mahal kita",
+  "gihigugma tika",
+  "aku tresna marang kowe",
+  "nakupenda",
+  "እወድሻለሁ",
+  "ngiyakuthanda",
+  "ndiyakuthanda",
+  "ek het jou lief",
+  "mo nifẹ rẹ",
+  "waan ku jeclahay",
+  "tiako ianao",
+  "aloha au iā ʻoe",
+  "mwen renmen ou",
+  "munakuyki",
+  "rohayhu",
+  "is breá liom thú",
+  "tha gaol agam ort",
+  "rwy'n dy garu di",
+  "maite zaitut",
+  "t'estimo",
+  "quérote",
+  "ech hunn dech gär",
+  "inħobbok",
+  "mi amas vin",
+  "te amo (lat.)",
+  "ti tengu caru",
+  "ti amu",
+  "ik hâld fan dy",
+  "eg elski teg",
+  "ez ji te hez dikim",
+  "эпӗ сана юрататӑп",
+  "мин эйигин таптыыбын",
+  "איך האָב דיך ליב",
+  ".. / .-.. --- ...- . / -.-- --- ..-",
+  "i <3 u",
+  "01101100 01101111 01110110 01100101"
+ ],
+ "extra_phrases": [
+  "всегда скучаю",
+  "расстояние не помеха",
+  "ты — мой дом",
+  "моя вселенная",
+  "навсегда",
+  "ты — моё всё",
+  "до луны и обратно",
+  "мысли о тебе",
+  "моя звёздочка",
+  "обнимаю крепко",
+  "жду встречи",
+  "моё солнце",
+  "лучшее, что случилось",
+  "каждый день с тобой",
+  "в каждом ударе сердца",
+  "моё счастье",
+  "сладких снов",
+  "доброе утро, любовь",
+  "целую",
+  "хочу к тебе",
+  "мой человек",
+  "ты мой свет",
+  "км ничего не значат",
+  "вместе",
+  "мы справимся",
+  "я рядом",
+  "держу за руку",
+  "365 дней",
+  "8760 часов",
+  "525 600 минут",
+  "наш первый год",
+  "одна орбита на двоих",
+  "ты и я",
+  "мы",
+  "спасибо, что ты есть",
+  "люблю твой смех",
+  "думаю о тебе",
+  "скоро увидимся",
+  "мой любимый голос",
+  "тепло от тебя",
+  "до самой последней звезды",
+  "только ты",
+  "i miss you",
+  "forever yours",
+  "my universe",
+  "you & me",
+  "my person",
+  "always",
+  "endlessly",
+  "to the moon and back",
+  "xoxo",
+  "<3",
+  "∞",
+  "♥",
+  "my favourite hello",
+  "home is you",
+  "still falling",
+  "my safe place",
+  "you're my sunshine",
+  "1 year of us",
+  "always & forever",
+  "you + me = us",
+  "my heart is yours"
+ ],
+ "labels": [
+  {
+   "id": "story",
+   "text": "наша история",
+   "clickable": true,
+   "kaomoji": "(づ｡◕‿‿◕｡)づ",
+   "sticker": "static/stickers/story_a.jpg",
+   "gif": "static/stickers/story_b.jpg",
+   "banner": {
+    "kicker": "глава i · с чего всё началось",
+    "sections": [
+     {
+      "type": "lead",
+      "text": "даша привет!! это то, с чего начиналась наша совместная история)"
+     },
+     {
+      "type": "text",
+      "text": "для меня она началась именно тогда, когда мы с тобой начали писать глубокие сообщения друг другу (как ни странно, это было почти с самого первого дня аххаахах). я был очень рад найти человека, с которым можно было поговорить о всяком сложном и, самое главное, быть понятым этим человеком."
+     },
+     {
+      "type": "text",
+      "text": "напомню, что мы с тобой общаемся уже 520 дней, елы палы, а встречаемся уже год! это очень крутая дата, и надеюсь, что с годами она будет только увеличиваться)"
+     },
+     {
+      "type": "text",
+      "text": "о, а вот здесь, кстати, мы с тобой формально познакомились"
+     },
+     {
+      "type": "map",
+      "address": "Курск, микрорайон Северо-Западный, проезд Сергеева, 14, 305048",
+      "label": "здесь",
+      "zoom": 17
+     },
+     {
+      "type": "text",
+      "text": "а здесь уже не совсем формально 🙂"
+     },
+     {
+      "type": "map",
+      "address": "Курск, Фетовская улица, 58",
+      "label": "здесь",
+      "zoom": 17
+     },
+     {
+      "type": "text",
+      "text": "а вот здесь один молодой человек решил кому-то признаться в любви, и с тех пор ни разу не пожалел)"
+     },
+     {
+      "type": "map",
+      "address": "Курск, улица Ленина, 26, 305000",
+      "label": "здесь",
+      "zoom": 17
+     },
+     {
+      "type": "quote",
+      "text": "я очень верю в то, что мы сможем сделать нашу собственную историю и сделать её счастливой ❤️"
+     }
+    ],
+    "art": [
+     {
+      "image": "static/img/photo_me.jpg",
+      "caption": "я",
+      "photo": true
+     },
+     {
+      "image": "static/img/photo_her.jpg",
+      "caption": "ты ♥",
+      "photo": true
+     },
+     {
+      "image": "static/stickers/story_a.jpg",
+      "caption": "мы, спустя год",
+      "sticker": true
+     },
+     {
+      "image": "static/stickers/story_b.jpg",
+      "caption": "цветок для тебя",
+      "sticker": true
+     },
+     {
+      "scene": "moon",
+      "caption": ""
+     },
+     {
+      "scene": "chat",
+      "caption": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "distance",
+   "text": "расстояние",
+   "clickable": true,
+   "kaomoji": "✈ ~ ~ ♡",
+   "sticker": "static/stickers/distance_a.jpg",
+   "gif": "static/stickers/distance_b.jpg",
+   "banner": {
+    "kicker": "глава ii · километры",
+    "sections": [
+     {
+      "type": "widget",
+      "name": "route",
+      "from": "москва",
+      "to": "санкт-петербург",
+      "caption": "по рельсам — к тебе"
+     },
+     {
+      "type": "lead",
+      "text": "довольно забавно осознавать, что где-то на другом конце россии сейчас сидит моя дашулька, занимается своими делами, ходит на учебу, общается с людьми, а вечером мы с ней созвонимся и будем рассказывать друг другу, как прошел наш день)"
+     },
+     {
+      "type": "text",
+      "text": "конечно, мне очень не хватает твоего физического присутствия. иногда хочется просто выйти с тобой погулять, посидеть где-нибудь вместе или обнять тебя, не дожидаясь очередной встречи."
+     },
+     {
+      "type": "list",
+      "heading": "зато у нас с тобой появились свои маленькие традиции, которые помогают мне ощущать твое присутствие даже на таком расстоянии:",
+      "items": [
+       "наши вечерние созвоны (на нас билайн реально бизнес делает);",
+       "ежедневные «спокойной ночи» и «доброе утро»;",
+       "«сеня, я тебя люблю» (даша очень хочет фисташковый йогурт);",
+       "рассказы обо всяких мелочах, произошедших за день, которые, наверное, никому другому я бы даже не стал рассказывать."
+      ]
+     },
+     {
+      "type": "text",
+      "text": "мне нравится, что мы постепенно учимся быть частью повседневной жизни друг друга, даже находясь в разных городах."
+     },
+     {
+      "type": "quote",
+      "text": "и все-таки очень хочется однажды вечером вместо очередного созвона просто прийти к тебе, обнять и спросить, как прошел твой день)"
+     }
+    ],
+    "art": [
+     {
+      "image": "static/img/trip_platform.jpg",
+      "caption": "",
+      "photo": true,
+      "pos": "50% 46%"
+     },
+     {
+      "image": "static/img/trip_speed.jpg",
+      "caption": "",
+      "photo": true,
+      "ratio": "1 / 1",
+      "pos": "50% 50%"
+     },
+     {
+      "scene": "yogurt",
+      "caption": "фисташковый йогурт"
+     },
+     {
+      "scene": "daynight",
+      "caption": "спокойной ночи ↔ доброе утро"
+     },
+     {
+      "image": "static/stickers/distance_a.jpg",
+      "caption": "",
+      "sticker": true
+     },
+     {
+      "scene": "trainheart",
+      "caption": "поезд к тебе"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ad",
+   "text": "реклама",
+   "clickable": true,
+   "kaomoji": "(☞ﾟヮﾟ)☞",
+   "sticker": "static/stickers/ad_a.jpg",
+   "gif": "static/stickers/ad_b.jpg",
+   "banner": {
+    "kicker": "★ рекламная пауза ★",
+    "sections": [
+     {
+      "type": "lead",
+      "text": "продаётся сеня. цена — ваша любовь."
+     },
+     {
+      "type": "list",
+      "heading": "гарантируем, он будет:",
+      "items": [
+       "убирать",
+       "очень-очень сильно любить",
+       "мыть посуду",
+       "не разбрасывать носки",
+       "приезжать почаще 💋",
+       "забирать с работы на майбахе",
+       "баловать сладостями",
+       "дарить обнимашки, когда захочется",
+       "всё время писать «доброе утро» и «сладких снов»"
+      ]
+     },
+     {
+      "type": "list",
+      "items": [
+       "обещает бесплатную доставку поддержки в любую точку мира",
+       "ну и, конечно же, пожизненную гарантию на чувства"
+      ]
+     },
+     {
+      "type": "quote",
+      "text": "возврата нет (не понадобится)"
+     },
+     {
+      "type": "smallprint",
+      "text": "* предложение действует навсегда. количество любви не ограничено. возможные побочные эффекты: улыбка без причины, бабочки в животе, желание перечитать переписку."
+     }
+    ],
+    "art": [
+     {
+      "image": "static/img/ad_hall.jpg",
+      "caption": "",
+      "photo": true,
+      "pos": "50% 36%"
+     },
+     {
+      "image": "static/img/ad_balloons.jpg",
+      "caption": "",
+      "photo": true,
+      "pos": "50% 58%"
+     },
+     {
+      "image": "static/img/ad_night.jpg",
+      "caption": "",
+      "photo": true,
+      "pos": "50% 42%"
+     },
+     {
+      "scene": "rating",
+      "caption": ""
+     },
+     {
+      "scene": "badge",
+      "caption": "−100% грусти"
+     },
+     {
+      "image": "static/stickers/ad_a.jpg",
+      "caption": "скидка на обнимашки",
+      "sticker": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "time",
+   "text": "времечко не ждет",
+   "clickable": true,
+   "kaomoji": "[ 23:59 ]",
+   "sticker": "static/stickers/time_a.jpg",
+   "gif": "static/stickers/time_b.gif",
+   "banner": {
+    "kicker": "глава iv · тик-так",
+    "sections": [
+     {
+      "type": "widget",
+      "name": "counter"
+     },
+     {
+      "type": "lead",
+      "text": "время — единственное, что нельзя вернуть. поэтому я хочу тратить его на тебя."
+     },
+     {
+      "type": "text",
+      "text": "каждая секунда этого счётчика — немного нас: разговоры, смех, тишина вдвоём, ожидание встречи. пусть цифры растут ещё очень-очень долго."
+     },
+     {
+      "type": "quote",
+      "text": "времечко не ждёт — значит, и мы не будем. люблю тебя прямо сейчас."
+     }
+    ],
+    "art": [
+     {
+      "image": "static/stickers/time_a.jpg",
+      "caption": "ни секунды зря",
+      "sticker": true
+     },
+     {
+      "scene": "hourglass",
+      "caption": "песок, которого не жалко"
+     },
+     {
+      "image": "static/stickers/time_b.gif",
+      "caption": "",
+      "sticker": true
+     },
+     {
+      "scene": "clock",
+      "caption": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "feelings",
+   "text": "feelings",
+   "clickable": true,
+   "kaomoji": "(♡˙︶˙♡)",
+   "sticker": "static/stickers/feel_a.jpg",
+   "gif": "static/stickers/feel_b.jpg",
+   "banner": {
+    "kicker": "chapter v · feelings",
+    "sections": [
+     {
+      "type": "lead",
+      "text": "some feelings don't fit into words, so i built them a galaxy."
+     },
+     {
+      "type": "text",
+      "text": "you are the calm in my noise and the spark in my calm. you are the reason ordinary days feel like small holidays. when something good happens, you are the first person i want to tell. when something hard happens, yours is the voice i want to hear."
+     },
+     {
+      "type": "list",
+      "heading": "with you i feel",
+      "items": [
+       "safe — when you say my name",
+       "at home — wherever your voice is",
+       "brave — because you believe in me",
+       "lucky — every single day"
+      ]
+     },
+     {
+      "type": "quote",
+      "text": "i fall in love with you a little more every time you laugh."
+     }
+    ],
+    "art": [
+     {
+      "image": "static/stickers/feel_a.jpg",
+      "caption": "сердце — тебе",
+      "sticker": true
+     },
+     {
+      "scene": "heartbeat",
+      "caption": "my heart, live"
+     },
+     {
+      "image": "static/stickers/feel_b.jpg",
+      "caption": "holding tight",
+      "sticker": true
+     },
+     {
+      "scene": "butterflies",
+      "caption": "still here, a year later"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sad",
+   "text": "грустиночка",
+   "clickable": true,
+   "kaomoji": "(｡•́︿•̀｡)",
+   "sticker": "static/stickers/sad_a.jpg",
+   "gif": "static/stickers/sad_b.jpg",
+   "banner": {
+    "kicker": "глава vi · если вдруг грустно",
+    "sections": [
+     {
+      "type": "lead",
+      "text": "иногда бывает тяжело — и это нормально. для таких дней здесь лежит маленькая инструкция."
+     },
+     {
+      "type": "list",
+      "heading": "инструкция от грустинок",
+      "items": [
+       "вдохнуть, выдохнуть: ты справишься — ты всегда справляешься",
+       "написать мне, даже если повод кажется маленьким",
+       "укутаться в плед и сделать чай",
+       "вспомнить: тебя очень сильно любят",
+       "вернуться в эту галактику — каждая надпись здесь про тебя"
+      ]
+     },
+     {
+      "type": "text",
+      "text": "грустинки проходят. а я — нет. я остаюсь рядом в хорошие дни и особенно в плохие."
+     },
+     {
+      "type": "quote",
+      "text": "даже самый долгий дождь когда-нибудь заканчивается. я подожду его вместе с тобой."
+     }
+    ],
+    "art": [
+     {
+      "image": "static/stickers/sad_a.jpg",
+      "caption": "ням-ням, и всё пройдёт",
+      "sticker": true
+     },
+     {
+      "scene": "rain",
+      "caption": "дождь закончится"
+     },
+     {
+      "image": "static/stickers/sad_b.jpg",
+      "caption": "обнимашки лечат",
+      "sticker": true
+     },
+     {
+      "scene": "tea",
+      "caption": "чай и плед"
+     }
+    ]
+   }
+  },
+  {
+   "id": "as",
+   "text": "[as]",
+   "clickable": true,
+   "kaomoji": "ʕ•ᴥ•ʔ",
+   "sticker": "static/stickers/as_a.jpg",
+   "gif": "static/stickers/as_b.jpg",
+   "banner": {
+    "kicker": "глава vii · [as] — ассоциации",
+    "sections": [
+     {
+      "type": "collage",
+      "text": [
+       "знаешь, каждый раз, когда мне на телефон приходит уведомление, я надеюсь, что это ты написала) да и вообще, сколько бы мы с тобой ни созванивались, мне все равно хочется слышать твой голос.",
+       "кстати, мне кажется, после переезда в другой город твой вайб немного поменялся. ты стала более общительной, чтоль 🤷",
+       "мне очень нравится наблюдать за тем, как ты меняешься. тебе правда идет и новый город, и твое окружение, ты на глазах становишься более «культурной» ахах. но больше всего меня радует то, что ты горишь своим делом. мне хочется, чтобы ты и дальше получала такое же удовольствие от искусства и рисования, потому что твои руки действительно создают прекрасное 🥺",
+       "а еще меня не перестает удивлять твоя способность проникаться переживаниями других людей. даша, я иногда вообще не понимаю, откуда у тебя столько душевных сил, молюсь на тебя и твое ментальное здоровье 🙏🏻 надеюсь, ты и сама понимаешь, насколько это ценное качество, и не забываешь при этом заботиться о себе. мне очень повезло с тобой)"
+      ],
+      "left": [
+       {
+        "image": "static/img/as_dance.jpg",
+        "ratio": "1200 / 1268",
+        "pos": "50% 40%"
+       },
+       {
+        "image": "static/img/as_lamp.jpg",
+        "ratio": "999 / 1892",
+        "pos": "50% 70%"
+       },
+       {
+        "image": "static/img/as_letter.jpg",
+        "ratio": "736 / 736",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/as_library.jpg",
+        "ratio": "735 / 478",
+        "pos": "50% 50%"
+       }
+      ],
+      "right": [
+       {
+        "image": "static/img/as_hug.jpg",
+        "ratio": "900 / 1200",
+        "pos": "50% 40%"
+       },
+       {
+        "image": "static/img/as_hand.jpg",
+        "ratio": "736 / 736",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/as_empathy.jpg",
+        "ratio": "1200 / 1200",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/as_handbook.jpg",
+        "ratio": "500 / 490",
+        "pos": "50% 50%"
+       }
+      ]
+     },
+     {
+      "type": "collage",
+      "tight": true,
+      "text": [
+       "отдельного внимания заслуживает наш с тобой юмор. мне нравится, что за этот год у нас появилось столько всяких локалок, смысл которых, наверное, даже объяснить другому человеку нормально не получится ахах.",
+       "надеюсь, со временем их будет только больше, а мы с тобой будем все меньше стесняться дурачиться друг перед другом)",
+       "вот, кстати, мемесы, в которых я буквально вижу тебя."
+      ],
+      "left": [
+       {
+        "image": "static/img/m_pink.jpg",
+        "ratio": "1080 / 1132",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/as_thinking.jpg",
+        "ratio": "1100 / 695",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_balbesik.jpg",
+        "ratio": "972 / 1000",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_zaika.jpg",
+        "ratio": "1179 / 855",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_nedosyp.jpg",
+        "ratio": "1200 / 691",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_skuchau.jpg",
+        "ratio": "1080 / 911",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_tikho.jpg",
+        "ratio": "898 / 1200",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_gif.gif",
+        "ratio": "374 / 374",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_frog_witch.webp",
+        "ratio": "736 / 978",
+        "pos": "50% 50%"
+       }
+      ],
+      "right": [
+       {
+        "image": "static/img/m_klyanis.jpg",
+        "ratio": "1179 / 1438",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_pristavat.jpg",
+        "ratio": "1200 / 917",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_opazd.jpg",
+        "ratio": "736 / 736",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_porisuyu.jpg",
+        "ratio": "845 / 720",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_vaib.jpg",
+        "ratio": "1200 / 1145",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_podkat.jpg",
+        "ratio": "735 / 684",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_hamster.jpg",
+        "ratio": "640 / 640",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/as_laptop.jpg",
+        "ratio": "1200 / 1600",
+        "pos": "50% 40%"
+       },
+       {
+        "image": "static/img/m_frog.webp",
+        "ratio": "750 / 751",
+        "pos": "50% 50%"
+       }
+      ],
+      "mid": [
+       {
+        "image": "static/img/as_vibe.jpg",
+        "ratio": "736 / 736",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_be.jpg",
+        "ratio": "736 / 642",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_dog.jpg",
+        "ratio": "736 / 736",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_harmony.jpg",
+        "ratio": "736 / 736",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_dark.jpg",
+        "ratio": "736 / 736",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_cj.jpg",
+        "ratio": "611 / 609",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_bunny.jpg",
+        "ratio": "736 / 736",
+        "pos": "50% 50%"
+       },
+       {
+        "image": "static/img/m_cat_throne.webp",
+        "ratio": "735 / 683",
+        "pos": "50% 50%"
+       }
+      ]
+     }
+    ],
+    "art": [],
+    "layout": "blocks"
+   }
+  },
+  {
+   "id": "us",
+   "text": "мы",
+   "clickable": true,
+   "kaomoji": "(っ˘з(˘⌣˘ )",
+   "sticker": "static/stickers/us_a.jpg",
+   "gif": "static/stickers/us_b.jpg",
+   "banner": {
+    "kicker": "глава viii · мы",
+    "sections": [
+     {
+      "type": "text",
+      "text": "дашуль, здесь я хочу быть с тобой наиболее откровенен. я часто задумываюсь над тем что из себя представляют наши отношения и знаешь, каждый раз встречаюсь с довольно противоречивыми для себя чувствами. прежде всего, когда я думаю о нас, у меня появляется радость, теплота и спокойствие на душе, у меня есть вот самый прекрасный человечек на планете, но и одновременно с этим возникает ощущение, что мы находимся гораздо дальше друг от друга, чем хотелось бы."
+     },
+     {
+      "type": "text",
+      "text": "и, поразмышляв, я понял, что именно в этом и заключается наша главная особенность. да, это странно, мне комфортно находиться с тобой, я безмерно ценю наше с тобой общение, но иногда я и ты ощущаемся вообще незнакомыми друг другу людьми, однако, это не всегда плохо. для меня ты все равно остаешься близким человеком, таким маленьким островочком стабильности, в который хочется возвращаться снова и снова, несмотря не периодические недопонимания и сложности, потому что мне с тобой правда хорошо."
+     },
+     {
+      "type": "text",
+      "text": "еще мне нравится наша \"детскость\", вся милота, что часто происходит между нами. мы так пытаемся сделать из себя взрослых и у нас так это не получается ахах (но мы изменимся конечно!), мы больше походим на неуклюжих котят, когда гуляем вместе)"
+     },
+     {
+      "type": "text",
+      "text": "признаюсь тебе в том, что когда я предлагал тебе встречаться я хотел от себя очень многого, возможно вообще полностью перестроить свою личность, но это же невозможно. наше общение переходило из одной формы в другую, когда мы с тобой могли говорить вообще абсолютно обо всем, узнавая друг друга: семейные ценности? да, окей, давай. сплетни? да вообще без проблем. конечно, потом оно стало уже не таким насыщенным, потому что мы узнали друг о друге гораздо больше, и мы с тобой проводили время часто молчаливо. ну а что сейчас? между нами расстояние, и как ни странно, мне кажется, что мы именно сейчас с тобой ближе всего."
+     },
+     {
+      "type": "text",
+      "text": "когда мы с тобой заняты правда интересными для нас вещами, появляется желание искренне делиться своим внутренними переживаниями и новостями даже о \"самой скучной\" в мире рутине, что будет казаться интересной, даже для такого домоседа как я. мы стали более живыми что ли. ну ладно я стал, ты и до этого была лучиком). я очень ценю эти моменты. иногда мне даже кажется, что возможность скучать друг по другу помогает по-новому взглянуть на то, что раньше воспринималось как нечто само собой разумеющееся."
+     },
+     {
+      "type": "text",
+      "text": "я понимаю, что иногда я более закрытый чем, мне хотелось быть с тобой. я честно вижу все твои, твои старания, чтобы сделать мне хорошо и чтобы разобраться в себе и отношениях, я честно пытаюсь тебе открываться хоть и постепенно. мне очень тяжело это делать, я очень боюсь тебя расстроить и оттолкнуть от себя, а я очень тобой дорожу и мне не хочется еще дальше отдаляться от тебя. я не хочу чтобы страх ошибиться мешал нам становиться ближе."
+     },
+     {
+      "type": "text",
+      "text": "как не покрути а я тебя все равно очень люблю! я всей своей душой ненавижу самоанализ если честно, а все равно его делаю. до встречи с тобой я ощущал себя прям гением суждений. любовь - это когда есть что-то, за что можно любить, все проблемы можно решить сухим анализом, но как же я ошибался! только недавно в голову мне пришла мысль, что какой нафиг анализ про любовь, если это прежде всего чувство, живущее внутри человека, в самой его груди, когда ночью спишь и думаешь только о ней, когда думаешь над именами ваших будущих детей, когда и ждешь по вечерам звонка только от этого человека, когда просто разорвать в объятиях хочется человека в конце концов! может показаться что я совсем ребенок, черт с ним, мне кажется, что взрослой тете или дяде внутри каждого из нас просто нельзя давать руководство над каждой сферой жизни. мы просто обязаны жить, любить и смеяться!"
+     },
+     {
+      "type": "text",
+      "text": "ты по-настоящему растопила мое каменное сердце 🥀не, я серьезно, не смейся только, я знаю, что еще тот поэт. ты для меня пример самого человечного человека из всех, способная и смеяться и плакать, разделить и понять, и ооо боже даша, это такое прекрасное чувство, быть разделенным другим человеком. возможно, я пытаюсь слишком часто пытаюсь сделать все идеально, что делает обстановку дел слишком хуже, особенно постоянным надумыванием, но благодаря нашим разговорам и, упаси господи, матрице судьбы, я захотел внутренне поменять себя, свое отношение к окружающему миру, не все так плохо же вокруг)"
+     },
+     {
+      "type": "text",
+      "text": "я думаю, это и есть то, что я очень долго искал. человека, который будет мне поистине дорог. да, безусловно будет еще много неприятных разговоров о том, как что кому приятно, но я думаю, что мы готовы к такому разговору, ведь и не такое вместе проходили) тем более сейчас есть бесплатный семейный психолог джи пи ти эй ай, будем вместе думать над нашими переживаниями, ай да еще шутить научимся круто не задумываясь о том, чтобы кого-то задеть (не загадывая, я не хочу от тебя затрещины за просто так получать)."
+     },
+     {
+      "type": "text",
+      "text": "надеюсь тебе понравился мой небольшой презентик на нашу первую годовщину, я старался)"
+     }
+    ],
+    "art": [
+     {
+      "image": "static/stickers/us_letter_01.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1536"
+     },
+     {
+      "image": "static/stickers/us_letter_02.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "1536 / 2048"
+     },
+     {
+      "image": "static/stickers/us_letter_03.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "1536 / 2048"
+     },
+     {
+      "image": "static/stickers/us_letter_04.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1900"
+     },
+     {
+      "image": "static/stickers/us_letter_05.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "736 / 736"
+     },
+     {
+      "image": "static/stickers/us_letter_06.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "1024 / 1024"
+     },
+     {
+      "image": "static/stickers/us_letter_08.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1536"
+     },
+     {
+      "image": "static/stickers/us_letter_09.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1536"
+     },
+     {
+      "image": "static/stickers/us_letter_10.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1365"
+     },
+     {
+      "image": "static/stickers/us_letter_11.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1365"
+     },
+     {
+      "image": "static/stickers/us_letter_12.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1536"
+     },
+     {
+      "image": "static/stickers/us_letter_13.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1536"
+     },
+     {
+      "image": "static/stickers/us_letter_14.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "1536 / 2048"
+     },
+     {
+      "image": "static/stickers/us_letter_15.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1536"
+     },
+     {
+      "image": "static/stickers/us_letter_16.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "2048 / 1536"
+     },
+     {
+      "image": "static/stickers/us_letter_17.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "1536 / 2048"
+     },
+     {
+      "image": "static/stickers/us_letter_18.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "1280 / 960"
+     },
+     {
+      "image": "static/stickers/us_letter_20.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "720 / 720"
+     },
+     {
+      "image": "static/stickers/us_letter_21.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "865 / 796"
+     },
+     {
+      "image": "static/stickers/us_letter_22.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "750 / 750"
+     },
+     {
+      "image": "static/stickers/us_letter_23.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "640 / 640"
+     },
+     {
+      "image": "static/stickers/us_letter_24.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "1080 / 1027"
+     },
+     {
+      "image": "static/stickers/us_letter_25.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "640 / 800"
+     },
+     {
+      "image": "static/stickers/us_letter_26.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "736 / 724"
+     },
+     {
+      "image": "static/stickers/us_letter_27.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "640 / 960"
+     },
+     {
+      "image": "static/stickers/us_letter_28.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "736 / 736"
+     },
+     {
+      "image": "static/stickers/us_letter_29.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "552 / 552"
+     },
+     {
+      "image": "static/stickers/us_letter_30.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "900 / 1200"
+     },
+     {
+      "image": "static/stickers/us_letter_31.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "673 / 846"
+     },
+     {
+      "image": "static/stickers/us_letter_32.webp",
+      "caption": "",
+      "photo": true,
+      "ratio": "741 / 741"
+     }
+    ],
+    "reverse_photos": [
+     "static/stickers/us_reverse_1.webp",
+     "static/stickers/us_reverse_2.webp",
+     "static/stickers/us_reverse_3.webp",
+     "static/stickers/us_reverse_4.webp",
+     "static/stickers/us_reverse_5.webp",
+     "static/stickers/us_reverse_6.webp",
+     "static/stickers/us_reverse_7.webp",
+     "static/stickers/us_reverse_8.webp"
+    ],
+    "childhood_photos": [
+     "static/stickers/us_letter_07.webp",
+     "static/stickers/us_letter_19.webp"
+    ],
+    "reverse_center": 7
+   }
+  },
+  {
+   "id": "promises",
+   "text": "promises",
+   "clickable": true,
+   "kaomoji": "( ˘ ³˘)♥",
+   "sticker": "static/stickers/promises_a.gif",
+   "gif": "",
+   "banner": {
+    "kicker": "chapter ix · promises",
+    "sections": [
+     {
+      "type": "lead",
+      "text": "обещания, которые я буду выполнять каждый день — не только в годовщину."
+     },
+     {
+      "type": "list",
+      "items": [
+       "i promise to listen — даже когда ты говоришь «всё нормально»",
+       "i promise to make you laugh — особенно когда не хочется",
+       "i promise to be honest — всегда",
+       "i promise to choose you — снова и снова",
+       "i promise to hold your hand — на любом расстоянии"
+      ]
+     },
+     {
+      "type": "quote",
+      "text": "это не клятвы на бумаге. это то, что я и так собираюсь делать."
+     }
+    ],
+    "art": [
+     {
+      "image": "static/stickers/promises_a.gif",
+      "caption": "",
+      "sticker": true
+     },
+     {
+      "scene": "envelope",
+      "caption": ""
+     },
+     {
+      "scene": "lock",
+      "caption": ""
+     }
+    ]
+   }
+  }
+ ]
+}
